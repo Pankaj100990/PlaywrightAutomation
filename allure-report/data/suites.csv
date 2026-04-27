@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4622","UI Controls","","2026-03-12","failed","2026-03-12","","UIControls.spec.js","",""
+"","10443","Browser Context Playwright test","","2026-03-12","passed","2026-03-12","","UIBasictest.spec.js","",""
+"","1942","Visual Comparison","","2026-03-12","failed","2026-03-12","","screenshotVisualComparison.spec.js","",""
+"","10922","Abort Browser Context Playwright test","","2026-03-12","passed","2026-03-12","","abortAPICalls.spec.js","",""
+"","9708","Frames Handling","","2026-03-12","passed","2026-03-12","","NavigateDialogFramesHandle.spec.js","",""
+"","5393","Playwright special Locators","","2026-03-12","passed","2026-03-12","","UniqueGetByLocators.spec.js","",""
